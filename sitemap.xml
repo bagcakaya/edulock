@@ -3,138 +3,363 @@
   <!-- Ana Sayfalar -->
   <url>
     <loc>https://www.edulock.com.tr/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/hesapla.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/rehber.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/hakkimizda.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/iletisim.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.70</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/indir.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
     <loc>https://www.edulock.com.tr/privacy.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.40</priority>
   </url>
-
-  <!-- Puan Türü Bazlı Tercih Sayfaları -->
+  <!-- Statik Bölüm, Üniversite, Şehir ve Puan Türü Taban Puanları Sayfaları -->
   <url>
-    <loc>https://www.edulock.com.tr/?p=SAY</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/bolum/bilgisayar-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/tip.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/hukuk.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/yazilim-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/dis-hekimligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/psikoloji.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/eczacilik.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/endustri-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/elektrik-elektronik-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/makine-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/mimarlik.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/hemsirelik.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/yonetim-bilisim-sistemleri.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/isletme.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/iktisat.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/pilotaj.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/yapay-zeka-muhendisligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/sinif-ogretmenligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/pdr.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/veteriner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/gastronomi-ve-mutfak-sanatlari.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/bolum/ingilizce-ogretmenligi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/universite/bogazici-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?p=EA</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/orta-dogu-teknik-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?p=S%C3%96Z</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/istanbul-teknik-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?p=D%C4%B0L</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- En Çok Aranan Bölümler -->
-  <url>
-    <loc>https://www.edulock.com.tr/?bolum=Bilgisayar+M%C3%BChendisli%C4%9Fi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/hacettepe-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=T%C4%B1p</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/istanbul-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Hukuk</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/ankara-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Yaz%C4%B1l%C4%B1m+M%C3%BChendisli%C4%9Fi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/yildiz-teknik-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Di%C5%9F+Hekimli%C4%9Fi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/gazi-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Psikoloji</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/ege-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Eczac%C4%B1l%C4%B1k</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/marmara-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=End%C3%BCstri+M%C3%BChendisli%C4%9Fi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/dokuz-eylul-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Hem%C5%9Firelik</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/koc-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Mimarlık</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/bilkent-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.edulock.com.tr/?bolum=Y%C3%B6netim+Bili%C5%9Fim+Sistemleri</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.edulock.com.tr/universite/sabanci-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/universite/galatasaray-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/universite/anadolu-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/universite/akdeniz-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/universite/ataturk-universitesi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/istanbul.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/ankara.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/izmir.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/eskisehir.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/antalya.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/bursa.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/konya.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/sehir/erzurum.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/puan/sayisal-bolumler.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/puan/esit-agirlik-bolumleri.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/puan/sozel-bolumler.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/puan/yabanci-dil-bolumleri.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://www.edulock.com.tr/puan/tyt-onlisans-bolumleri.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.82</priority>
   </url>
 </urlset>

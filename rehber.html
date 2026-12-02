@@ -305,7 +305,7 @@
 
 <nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
-    <a class="navbar-brand" href="index.html">
+    <a class="navbar-brand" href="/">
         <img src="favicon.png" alt="EduLock" class="brand-logo-icon">
         <span>EduLock</span>
         <span class="brand-divider d-none d-sm-inline">|</span>
@@ -317,7 +317,7 @@
     <div class="collapse navbar-collapse" id="anaMenu">
       <ul class="navbar-nav ms-auto align-items-lg-center">
         <li class="nav-item">
-          <a class="nav-link" href="index.html"><i class="fa-solid fa-table-list me-1"></i> Programlar</a>
+          <a class="nav-link" href="/"><i class="fa-solid fa-table-list me-1"></i> Programlar</a>
         </li>
         <li class="nav-item">
           <a class="nav-link active" href="rehber.html"><i class="fa-solid fa-compass me-1"></i> Eğilim Testi</a>
@@ -326,7 +326,7 @@
           <a class="nav-link" href="hesapla.html"><i class="fa-solid fa-calculator me-1"></i> Net & Sıralama</a>
         </li>
         <li class="nav-item">
-          <a href="index.html" class="btn btn-outline-danger btn-sm px-3 py-1 fw-bold d-inline-flex align-items-center gap-2 ms-lg-2 my-1 my-lg-0" style="border-radius: 6px;">
+          <a href="/" class="btn btn-outline-danger btn-sm px-3 py-1 fw-bold d-inline-flex align-items-center gap-2 ms-lg-2 my-1 my-lg-0" style="border-radius: 6px;">
             <i class="fa-regular fa-bookmark"></i> Tercih Listem
           </a>
         </li>
@@ -1096,7 +1096,7 @@
     let kazananBolum = "";
 
     function anaSayfayaGit() {
-        window.location.href = `index.html?bolum=${encodeURIComponent(kazananBolum)}`;
+        window.location.href = `/?bolum=${encodeURIComponent(kazananBolum)}`;
     }
 
     function ilerlemeGuncelle(val) {

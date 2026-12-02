@@ -345,7 +345,7 @@
 
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand" href="/">
                 <img src="favicon.png" alt="EduLock" class="brand-logo-icon">
                 <span>EduLock</span>
                 <span class="brand-divider d-none d-sm-inline">|</span>
@@ -356,11 +356,11 @@
             </button>
             <div class="collapse navbar-collapse" id="anaMenu">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-table-list me-1"></i> <span data-i18n="nav_home">Programlar</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="/"><i class="fa-solid fa-table-list me-1"></i> <span data-i18n="nav_home">Programlar</span></a></li>
                     <li class="nav-item"><a class="nav-link" href="rehber.html"><i class="fa-solid fa-compass me-1"></i> <span data-i18n="nav_robot">Eğilim Testi</span></a></li>
                     <li class="nav-item"><a class="nav-link active" href="hesapla.html"><i class="fa-solid fa-calculator me-1"></i> <span data-i18n="nav_calc">Net & Sıralama</span></a></li>
                     <li class="nav-item">
-                        <a href="index.html" class="btn btn-outline-danger btn-sm px-3 py-1 fw-bold d-inline-flex align-items-center gap-2 ms-lg-2 my-1 my-lg-0" style="border-radius: 6px;">
+                        <a href="/" class="btn btn-outline-danger btn-sm px-3 py-1 fw-bold d-inline-flex align-items-center gap-2 ms-lg-2 my-1 my-lg-0" style="border-radius: 6px;">
                             <i class="fa-regular fa-bookmark"></i> <span data-i18n="nav_my_list">Tercih Listem</span>
                         </a>
                     </li>
@@ -757,7 +757,7 @@
                             <span class="text-muted">• Kırık OBP (Önceki yıl yerleşenler): Ham Puan + (Diploma Notu × 0,3)</span>
                         </div>
                         <p class="mb-0">
-                            Hesapladığınız 2027 tahmini YKS başarı sıralamanızla hangi üniversite ve bölümlere yerleşebileceğinizi görmek için sağ paneldeki <strong>"Bu Sıralamayla Programları Gör"</strong> butonuna tıklayarak <a href="index.html" class="fw-bold text-decoration-underline" style="color: var(--primary);">2027 YKS Tercih Robotu</a> ekranına geçebilirsiniz.
+                            Hesapladığınız 2027 tahmini YKS başarı sıralamanızla hangi üniversite ve bölümlere yerleşebileceğinizi görmek için sağ paneldeki <strong>"Bu Sıralamayla Programları Gör"</strong> butonuna tıklayarak <a href="/" class="fw-bold text-decoration-underline" style="color: var(--primary);">2027 YKS Tercih Robotu</a> ekranına geçebilirsiniz.
                         </p>
                     </div>
                 </div>
@@ -979,7 +979,7 @@
         function bolumleriGoster() {
             if (!window.computedResult) return;
             const res = window.computedResult;
-            const targetUrl = `index.html?puanTuru=${res.puanTuru}&siralama=${res.siralama}&minSira=${res.minBand}&maxSira=${res.maxBand}`;
+            const targetUrl = `/?puanTuru=${res.puanTuru}&siralama=${res.siralama}&minSira=${res.minBand}&maxSira=${res.maxBand}`;
             window.location.href = targetUrl;
         }
 
